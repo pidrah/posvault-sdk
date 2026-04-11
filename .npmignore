@@ -1,0 +1,7 @@
+src/
+tsconfig.json
+.github/
+tests/
+examples/
+*.test.ts
+.gitignore
