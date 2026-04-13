@@ -4,7 +4,6 @@ vitest.config.ts
 .github/
 tests/
 examples/
-growth-bot/
 *.test.ts
 .gitignore
 .editorconfig
